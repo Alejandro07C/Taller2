@@ -8,7 +8,7 @@ import java.util.Scanner;
 
 /**
  *
- * @author Brithany Juleixy Carrion Peralta
+ * @author Asus
  */
 public class Ejemplo9 {
 
